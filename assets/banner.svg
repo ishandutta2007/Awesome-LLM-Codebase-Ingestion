@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="50%" stop-color="#131b2e" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" />
+      <stop offset="50%" stop-color="#a371f7" />
+      <stop offset="100%" stop-color="#3fb950" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Subtle Grid -->
+  <g stroke="#30363d" stroke-width="1" opacity="0.3">
+    <line x1="0" y1="60" x2="1200" y2="60" />
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="180" x2="1200" y2="180" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="200" y1="0" x2="200" y2="300" />
+    <line x1="400" y1="0" x2="400" y2="300" />
+    <line x1="600" y1="0" x2="600" y2="300" />
+    <line x1="800" y1="0" x2="800" y2="300" />
+    <line x1="1000" y1="0" x2="1000" y2="300" />
+  </g>
+
+  <!-- Background Animated Data Flow Lines (behind foreground) -->
+  <g fill="none" stroke-width="2" opacity="0.35">
+    <path d="M 40 240 Q 300 180 600 240 T 1160 220" stroke="#58a6ff" stroke-dasharray="10 8">
+      <animate attributeName="stroke-dashoffset" from="100" to="0" dur="6s" repeatCount="indefinite" />
+    </path>
+    <path d="M 40 70 Q 350 120 650 60 T 1160 90" stroke="#a371f7" stroke-dasharray="12 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="110" dur="7s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Animated Floating Pills in Background Corners -->
+  <g opacity="0.45">
+    <g>
+      <rect x="60" y="35" width="110" height="26" rx="13" fill="#1f2937" stroke="#58a6ff" stroke-width="1" />
+      <text x="115" y="52" font-family="monospace" font-size="12" fill="#58a6ff" text-anchor="middle">AST / Tree-sitter</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0" dur="4s" repeatCount="indefinite" />
+    </g>
+    <g>
+      <rect x="1010" y="40" width="130" height="26" rx="13" fill="#1f2937" stroke="#3fb950" stroke-width="1" />
+      <text x="1075" y="57" font-family="monospace" font-size="12" fill="#3fb950" text-anchor="middle">Token Packing</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 6; 0 0" dur="4.5s" repeatCount="indefinite" />
+    </g>
+    <g>
+      <rect x="80" y="235" width="120" height="26" rx="13" fill="#1f2937" stroke="#a371f7" stroke-width="1" />
+      <text x="140" y="252" font-family="monospace" font-size="12" fill="#a371f7" text-anchor="middle">MCP Servers</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 5; 0 0" dur="5s" repeatCount="indefinite" />
+    </g>
+    <g>
+      <rect x="990" y="235" width="145" height="26" rx="13" fill="#1f2937" stroke="#f78166" stroke-width="1" />
+      <text x="1062" y="252" font-family="monospace" font-size="12" fill="#f78166" text-anchor="middle">Repo-to-Prompt</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="3.8s" repeatCount="indefinite" />
+    </g>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top, never obscured) -->
+  <g>
+    <rect x="200" y="82" width="800" height="136" rx="12" fill="#0d1117" fill-opacity="0.82" stroke="url(#accentGrad)" stroke-width="1.5" />
+    <text x="600" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#ffffff" text-anchor="middle" filter="url(#glow)">
+      Awesome LLM Codebase Ingestion
+    </text>
+    <text x="600" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#8b949e" text-anchor="middle">
+      Repository-to-Prompt Packing  •  AST Compression  •  Token Optimization
+    </text>
+  </g>
+</svg>
