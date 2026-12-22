@@ -51,57 +51,57 @@ The LLM codebase ingestion and context-engineering tooling sector is an emerging
 
 ## 🛠️ Open-Source GitHub Projects
 
-*(Sorted by GitHub stars, descending)*
+*(Sorted by GitHub_Stars, descending)*
 
-- **[Context7 (`upstash/context7`)](https://github.com/upstash/context7)** [![GitHub stars](https://img.shields.io/github/stars/upstash/context7?style=social&color=white)](https://github.com/upstash/context7/stargazers)  
+- **[Context7 (`upstash/context7`)](https://github.com/upstash/context7)** [![GitHub_Stars](https://img.shields.io/github/stars/upstash/context7?style=social&color=white)](https://github.com/upstash/context7/stargazers)  
   MIT-licensed MCP server and documentation ingestion engine fetching up-to-date, version-specific library docs and code examples directly into AI coding prompts.
 
-- **[Aider RepoMap (`Aider-AI/aider`)](https://github.com/Aider-AI/aider)** [![GitHub stars](https://img.shields.io/github/stars/Aider-AI/aider?style=social&color=white)](https://github.com/Aider-AI/aider/stargazers)  
+- **[Aider RepoMap (`Aider-AI/aider`)](https://github.com/Aider-AI/aider)** [![GitHub_Stars](https://img.shields.io/github/stars/Aider-AI/aider?style=social&color=white)](https://github.com/Aider-AI/aider/stargazers)  
   Apache-2.0 AI pair-programming tool featuring a pioneering Tree-sitter + PageRank repository map generator that compresses entire codebases into high-signal symbol/signature graphs.
 
-- **[Gitleaks (`gitleaks/gitleaks`)](https://github.com/gitleaks/gitleaks)** [![GitHub stars](https://img.shields.io/github/stars/gitleaks/gitleaks?style=social&color=white)](https://github.com/gitleaks/gitleaks/stargazers)  
+- **[Gitleaks (`gitleaks/gitleaks`)](https://github.com/gitleaks/gitleaks)** [![GitHub_Stars](https://img.shields.io/github/stars/gitleaks/gitleaks?style=social&color=white)](https://github.com/gitleaks/gitleaks/stargazers)  
   MIT-licensed secret-scanning CLI used in codebase ingestion pipelines to detect and strip API keys, `.env` secrets, and credentials before sending code to external LLMs.
 
-- **[Repomix (`yamadashy/repomix`)](https://github.com/yamadashy/repomix)** [![GitHub stars](https://img.shields.io/github/stars/yamadashy/repomix?style=social&color=white)](https://github.com/yamadashy/repomix/stargazers)  
+- **[Repomix (`yamadashy/repomix`)](https://github.com/yamadashy/repomix)** [![GitHub_Stars](https://img.shields.io/github/stars/yamadashy/repomix?style=social&color=white)](https://github.com/yamadashy/repomix/stargazers)  
   MIT-licensed TypeScript/Node.js CLI tool packing entire repositories into AI-friendly XML, Markdown, or plain-text files with Tree-sitter code compression, Secretlint checks, and MCP server support.
 
-- **[Tree-sitter (`tree-sitter/tree-sitter`)](https://github.com/tree-sitter/tree-sitter)** [![GitHub stars](https://img.shields.io/github/stars/tree-sitter/tree-sitter?style=social&color=white)](https://github.com/tree-sitter/tree-sitter/stargazers)  
+- **[Tree-sitter (`tree-sitter/tree-sitter`)](https://github.com/tree-sitter/tree-sitter)** [![GitHub_Stars](https://img.shields.io/github/stars/tree-sitter/tree-sitter?style=social&color=white)](https://github.com/tree-sitter/tree-sitter/stargazers)  
   MIT-licensed incremental parsing system powering AST-based code compression, function signature extraction, and structural chunking across LLM codebase ingestion tools.
 
-- **[tiktoken (`openai/tiktoken`)](https://github.com/openai/tiktoken)** [![GitHub stars](https://img.shields.io/github/stars/openai/tiktoken?style=social&color=white)](https://github.com/openai/tiktoken/stargazers)  
+- **[tiktoken (`openai/tiktoken`)](https://github.com/openai/tiktoken)** [![GitHub_Stars](https://img.shields.io/github/stars/openai/tiktoken?style=social&color=white)](https://github.com/openai/tiktoken/stargazers)  
   MIT-licensed fast BPE tokenizer by OpenAI embedded across open-source codebase ingestion pipelines to enforce exact context-window budgets.
 
-- **[ast-grep (`ast-grep/ast-grep`)](https://github.com/ast-grep/ast-grep)** [![GitHub stars](https://img.shields.io/github/stars/ast-grep/ast-grep?style=social&color=white)](https://github.com/ast-grep/ast-grep/stargazers)  
+- **[ast-grep (`ast-grep/ast-grep`)](https://github.com/ast-grep/ast-grep)** [![GitHub_Stars](https://img.shields.io/github/stars/ast-grep/ast-grep?style=social&color=white)](https://github.com/ast-grep/ast-grep/stargazers)  
   MIT-licensed structural code search and AST rewriting CLI written in Rust, ideal for extracting targeted code patterns and symbols for LLM context windows.
 
-- **[Gitingest (`coderamp-labs/gitingest`)](https://github.com/coderamp-labs/gitingest)** [![GitHub stars](https://img.shields.io/github/stars/coderamp-labs/gitingest?style=social&color=white)](https://github.com/coderamp-labs/gitingest/stargazers)  
+- **[Gitingest (`coderamp-labs/gitingest`)](https://github.com/coderamp-labs/gitingest)** [![GitHub_Stars](https://img.shields.io/github/stars/coderamp-labs/gitingest?style=social&color=white)](https://github.com/coderamp-labs/gitingest/stargazers)  
   MIT-licensed Python CLI, library, and self-hostable web app turning any Git repository or local directory into a structured file-tree summary and concatenated text digest.
 
-- **[Code2Prompt (`mufeedvh/code2prompt`)](https://github.com/mufeedvh/code2prompt)** [![GitHub stars](https://img.shields.io/github/stars/mufeedvh/code2prompt?style=social&color=white)](https://github.com/mufeedvh/code2prompt/stargazers)  
+- **[Code2Prompt (`mufeedvh/code2prompt`)](https://github.com/mufeedvh/code2prompt)** [![GitHub_Stars](https://img.shields.io/github/stars/mufeedvh/code2prompt?style=social&color=white)](https://github.com/mufeedvh/code2prompt/stargazers)  
   MIT-licensed blazingly fast Rust CLI and Python SDK converting codebases into structured LLM prompts using customizable Handlebars templates, Git diff inclusion, and `tiktoken` counting.
 
-- **[files-to-prompt (`simonw/files-to-prompt`)](https://github.com/simonw/files-to-prompt)** [![GitHub stars](https://img.shields.io/github/stars/simonw/files-to-prompt?style=social&color=white)](https://github.com/simonw/files-to-prompt/stargazers)  
+- **[files-to-prompt (`simonw/files-to-prompt`)](https://github.com/simonw/files-to-prompt)** [![GitHub_Stars](https://img.shields.io/github/stars/simonw/files-to-prompt?style=social&color=white)](https://github.com/simonw/files-to-prompt/stargazers)  
   Apache-2.0 Python CLI utility by Simon Willison concatenating directories of files into a single prompt with optional Claude-optimized XML tags (`--cxml`) and extension filtering.
 
-- **[Yek (`bodo-run/yek`)](https://github.com/bodo-run/yek)** [![GitHub stars](https://img.shields.io/github/stars/bodo-run/yek?style=social&color=white)](https://github.com/bodo-run/yek/stargazers)  
+- **[Yek (`bodo-run/yek`)](https://github.com/bodo-run/yek)** [![GitHub_Stars](https://img.shields.io/github/stars/bodo-run/yek?style=social&color=white)](https://github.com/bodo-run/yek/stargazers)  
   MIT-licensed ultra-fast Rust tool serializing text-based repositories and directories for LLM consumption using Git commit history to prioritize the most recently active files within token budgets.
 
-- **[OneFileLLM (`jimmc414/OneFileLLM`)](https://github.com/jimmc414/OneFileLLM)** [![GitHub stars](https://img.shields.io/github/stars/jimmc414/OneFileLLM?style=social&color=white)](https://github.com/jimmc414/OneFileLLM/stargazers)  
+- **[OneFileLLM (`jimmc414/OneFileLLM`)](https://github.com/jimmc414/OneFileLLM)** [![GitHub_Stars](https://img.shields.io/github/stars/jimmc414/OneFileLLM?style=social&color=white)](https://github.com/jimmc414/OneFileLLM/stargazers)  
   MIT-licensed Python command-line tool aggregating local repositories, GitHub PRs/issues, Jupyter notebooks, academic papers, and documentation URLs into one clipboard-ready file.
 
-- **[Secretlint (`secretlint/secretlint`)](https://github.com/secretlint/secretlint)** [![GitHub stars](https://img.shields.io/github/stars/secretlint/secretlint?style=social&color=white)](https://github.com/secretlint/secretlint/stargazers)  
+- **[Secretlint (`secretlint/secretlint`)](https://github.com/secretlint/secretlint)** [![GitHub_Stars](https://img.shields.io/github/stars/secretlint/secretlint?style=social&color=white)](https://github.com/secretlint/secretlint/stargazers)  
   MIT-licensed pluggable linting tool integrated into repository packers (like Repomix) to prevent accidental credential leaks in generated LLM prompts.
 
-- **[KitOps (`kitops-ml/kitops`)](https://github.com/kitops-ml/kitops)** [![GitHub stars](https://img.shields.io/github/stars/kitops-ml/kitops?style=social&color=white)](https://github.com/kitops-ml/kitops/stargazers)  
+- **[KitOps (`kitops-ml/kitops`)](https://github.com/kitops-ml/kitops)** [![GitHub_Stars](https://img.shields.io/github/stars/kitops-ml/kitops?style=social&color=white)](https://github.com/kitops-ml/kitops/stargazers)  
   Apache-2.0 open-source packaging and serialization utility for AI/ML projects, source trees, and metadata for reproducible context injection.
 
-- **[Probe (`buger/probe`)](https://github.com/buger/probe)** [![GitHub stars](https://img.shields.io/github/stars/buger/probe?style=social&color=white)](https://github.com/buger/probe/stargazers)  
+- **[Probe (`buger/probe`)](https://github.com/buger/probe)** [![GitHub_Stars](https://img.shields.io/github/stars/buger/probe?style=social&color=white)](https://github.com/buger/probe/stargazers)  
   MIT-licensed AI-friendly, Tree-sitter + ripgrep code search tool written in Rust designed specifically for LLM coding agents.
 
-- **[codebase-digest (`kamilstanuch/codebase-digest`)](https://github.com/kamilstanuch/codebase-digest)** [![GitHub stars](https://img.shields.io/github/stars/kamilstanuch/codebase-digest?style=social&color=white)](https://github.com/kamilstanuch/codebase-digest/stargazers)  
+- **[codebase-digest (`kamilstanuch/codebase-digest`)](https://github.com/kamilstanuch/codebase-digest)** [![GitHub_Stars](https://img.shields.io/github/stars/kamilstanuch/codebase-digest?style=social&color=white)](https://github.com/kamilstanuch/codebase-digest/stargazers)  
   MIT-licensed Python CLI generating structured Markdown codebase digests, file trees, and token metrics.
 
-- **[llm-context (`cyberchitta/llm-context.py`)](https://github.com/cyberchitta/llm-context.py)** [![GitHub stars](https://img.shields.io/github/stars/cyberchitta/llm-context.py?style=social&color=white)](https://github.com/cyberchitta/llm-context.py/stargazers)  
+- **[llm-context (`cyberchitta/llm-context.py`)](https://github.com/cyberchitta/llm-context.py)** [![GitHub_Stars](https://img.shields.io/github/stars/cyberchitta/llm-context.py?style=social&color=white)](https://github.com/cyberchitta/llm-context.py/stargazers)  
   Apache-2.0 Python rule-based codebase context selection tool with AST outline mode and clipboard/MCP integration.
 
 **🧩 Frameworks for building custom systems**: Combine **Repomix / Gitingest / Code2Prompt** (for repository serialization) with **Tree-sitter / ast-grep** (for AST signature compression), **Gitleaks / Secretlint** (for automatic credential scrubbing), and **tiktoken** for a safe, high-signal codebase ingestion pipeline.
